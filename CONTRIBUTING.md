@@ -1,15 +1,14 @@
 # Contributing to depmap
 
-Thanks for your interest. This repository currently holds the README (the tool's
-documentation), three design drafts (`Setup.md`, `Additions.md`, `Inferance.md`) and a
-placeholder `package.json`. It has no source tree, build step or test suite yet, so there
+Thanks for your interest. This repository currently holds the README, a design document
+(`docs/design.md`) and a placeholder `package.json`. It has no source tree, build step or test suite yet, so there
 are no setup or test commands to run: the `test` script in `package.json` is npm's
 "no test specified" placeholder.
 
 ## Making a change
 
 - Open an issue or a PR with clear reproduction steps, as the README asks.
-- Keep the README, the drafts and `package.json` consistent with each other (for example,
+- Keep the README, the design document and `package.json` consistent with each other (for example,
   version and license).
 - State only what the repository supports; do not document a command that does not exist
   here.

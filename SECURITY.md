@@ -19,9 +19,9 @@ public disclosure.
 
 ## Scope
 
-This repository currently holds the README, three design drafts (`Setup.md`, `Additions.md`,
-`Inferance.md`) and a placeholder `package.json`. It contains no executable source. The
-README describes a tool that reads project files, writes `public/graph.json`, and serves a
+This repository currently holds the README, a design document (`docs/design.md`) and a
+placeholder `package.json`. It contains no executable source. The
+design document describes a tool that reads project files, writes `public/graph.json`, and serves a
 viewer on a local port (default 5656). In scope are security problems in the code that
 those documents specify: the local viewer server, file and path handling, and the loading
 of `depmap.config.ts`.
