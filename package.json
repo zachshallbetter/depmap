@@ -1,7 +1,7 @@
 {
   "name": "depmap",
   "version": "1.0.0",
-  "description": "depmap",
+  "description": "Planned dependency map and import-policy checker for JavaScript and TypeScript projects (design only)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
