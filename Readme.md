@@ -1,6 +1,6 @@
 # DepMap
 
-Dependency map + interactive viewer for JavaScript/TypeScript projects (Next.js/React friendly). Zero build step, Radix UI + ShadCN look and feel, URL-state, Inspector, and a Web Worker force layout.
+**Map JavaScript and TypeScript imports and check which dependencies are allowed.** DepMap writes a dependency graph and opens an interactive viewer with an inspector and shareable views.
 
 - Scans your repo and writes public/graph.json
 - Serves a viewer and opens your browser
